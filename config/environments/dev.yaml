@@ -1,0 +1,14 @@
+# DEV environment configuration
+env_name: dev
+base_url: "https://dev.satwahrms.example.com"
+api_base_url: "https://dev-api.satwahrms.example.com"
+timeout: 30000
+headless: true
+
+# Login credentials per role.
+# Passwords are NOT stored here - they are pulled from environment variables
+# (see .env.example) so real secrets never get committed to git.
+users:
+  default:
+    username: "dev_automation_user"
+    password: "${DEV_DEFAULT_PASSWORD}"

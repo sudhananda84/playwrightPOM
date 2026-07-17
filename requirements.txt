@@ -1,0 +1,18 @@
+# Core
+playwright>=1.45.0
+pytest>=8.2.0
+pytest-playwright>=0.5.0
+
+# Parallel execution
+pytest-xdist>=3.6.0
+
+# Reporting
+allure-pytest>=2.13.5
+
+# Config / test data
+python-dotenv>=1.0.1
+PyYAML>=6.0.1
+openpyxl>=3.1.2
+
+# Parallel-safe auth setup (file locking across xdist workers)
+filelock>=3.15.0

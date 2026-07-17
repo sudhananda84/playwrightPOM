@@ -1,0 +1,14 @@
+# QA environment configuration
+env_name: qa
+base_url: "https://qa.satwahrms.example.com"
+api_base_url: "https://qa-api.satwahrms.example.com"
+timeout: 30000
+headless: true
+
+# Login credentials per role.
+# Passwords are NOT stored here - they are pulled from environment variables
+# (see .env.example) so real secrets never get committed to git.
+users:
+  default:
+    username: "qa_automation_user"
+    password: "${QA_DEFAULT_PASSWORD}"

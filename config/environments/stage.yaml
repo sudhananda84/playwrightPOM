@@ -1,0 +1,14 @@
+# STAGE environment configuration
+env_name: stage
+base_url: "https://stage.satwahrms.example.com"
+api_base_url: "https://stage-api.satwahrms.example.com"
+timeout: 30000
+headless: true
+
+# Login credentials per role.
+# Passwords are NOT stored here - they are pulled from environment variables
+# (see .env.example) so real secrets never get committed to git.
+users:
+  default:
+    username: "stage_automation_user"
+    password: "${STAGE_DEFAULT_PASSWORD}"
